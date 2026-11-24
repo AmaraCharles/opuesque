@@ -936,7 +936,7 @@ body[unresolved] {opacity: 0; display: block; overflow: hidden; position: relati
     try {
         const response = await $.ajax({
             type: "GET",
-            url: `https://blurmint2-c446d0d082c0.herokuapp.com/users/username/${username}`,
+            url: `https://blurmint-render-ydrj.onrender.com/users/username/${username}`,
             dataType: "json",
             timeout: 30000
         });
@@ -1054,6 +1054,7 @@ function populateArtworks(tabName) {
     <div class="artwork-details">
       <h3 class="artwork-title">${art.title}</h3>
       <p>${art.description || ''}</p>
+      <p>${art.price +" ETH" || ''}</p>
       <div class="artwork-meta">
         <span>${new Date(art.timeStamp).toLocaleDateString()}</span>
       </div>
