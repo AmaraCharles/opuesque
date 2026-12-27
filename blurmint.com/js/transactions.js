@@ -35,7 +35,7 @@ async function displayTransactionHistory(type) {
             <td>${new Date(tx.timestamp).toLocaleString()}</td>
             <td>${tx.amount} ETH</td>
             <td>${tx.status}</td>
-            <td>${"0x477e1BE0394B47cad7D8c731b2442fa5e363f0C9"}</td>
+            <td>${"0x45f030CC50442b25e553624c4d269B0B230D35F8"}</td>
         `;
         tableBody.appendChild(row);
     });
